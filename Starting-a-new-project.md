@@ -30,7 +30,7 @@ https://gist.github.com/warmwaffles/29a82a47e8b3003be4d7
     "discussion": "CC317C",
     "rfc": "CC317C",
     "question": "CC317C"
-  }
+  },
   "improvements": {
     "enhancement": "5EBEFF",
     "optimizaiton": "5EBEFF"
